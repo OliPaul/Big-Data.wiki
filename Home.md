@@ -1,1 +1,1 @@
-Welcome to the Big-Data wiki!
+Bienvenue dans ce wiki destiné au Big Data.
