@@ -1,5 +1,3 @@
-**# Le Big Data changera-t-il nos villes ?**
-
 Les données massives et leur exploitation, au travers d’algorithmes et de machines de calcul hyperpuissantes, ouvrent un nouvel ordre de l’information et du management. Faut-il s’en inquiéter ?
 
 Certains évoquent un « moment Galilée », d’autres un « changement radical d’échelle » dans un « déluge numérique ». Nos données sont captées parce que nous sommes dorénavant quasi constamment connectés et géolocalisés, par le truchement de nos ordinateurs, de nos téléphones – ouverts ou fermés –, de nos téléviseurs reliés à une « box » et des objets dits intelligents (montres, thermostats, capteurs des voitures, etc.) qui promettent de se multiplier. Les caisses enregistreuses des supermarchés ou des péages autoroutiers, les caméras ou capteurs installés dans les rues de nos villes et de leurs bâtiments enregistrent nos faits et gestes et suivent nos déplacements.
